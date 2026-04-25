@@ -1,0 +1,12 @@
+# Code Composer Studio build output
+Debug/
+Release/
+
+# Compiled artifacts
+*.obj
+*.out
+*.map
+*.d
+
+# Local editor/OS files
+.DS_Store
