@@ -80,7 +80,7 @@ int main(void) {
                 current_chord = 1;
             }
         }
-        else if (joy_Y < 1000) {
+        }
             // Joystick DOWN selects Db major.
             if (current_chord != 2) {
                 playChord(PERIOD_Db4, PERIOD_F4, PERIOD_Ab4);
@@ -223,6 +223,8 @@ void playChord(unsigned int period1, unsigned int period2, unsigned int period3)
         TA1CCR1 = period2 / 2;
 
         // Voice 3 uses Timer B0 channel 5.
+
+        // This is a test
         TB0CCR0 = period3;
         TB0CCR5 = period3 / 2;
     }
